@@ -1,0 +1,7 @@
+$ python check_site.py https://erio-art.com/
+Checked at (UTC): 2026-12-05T13:40:41+00:00
+Requested URL: https://erio-art.com/
+Final URL: https://erio-art.com/
+HTTPS: yes
+HTTP status: 200
+Response headers received in: 961 ms
