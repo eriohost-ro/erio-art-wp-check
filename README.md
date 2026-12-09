@@ -18,9 +18,21 @@ python check_site.py http://erio-art.com/
 
 Exit codes are `0` for a successful HTTPS response (HTTP 2xx), `1` for any other HTTP response, and `2` for a request or argument error. The socket timeout is 15 seconds. The reported time includes redirects and ends when Python receives the final response headers.
 
-## Live example
+## Anonymized example
 
-See [example-output.txt](example-output.txt) for a run against Erio ART. Response times vary by network and location.
+A public homepage was checked to see whether it returned a successful response over HTTPS. The hostname below is a placeholder, the timestamp is omitted, and the timing is rounded from the recorded run.
+
+```text
+$ python check_site.py https://example.com/
+Requested URL: https://example.com/
+Final URL: https://example.com/
+HTTPS: yes
+HTTP status: 200
+Response headers received in: ~1 second
+Exit code: 0
+```
+
+The homepage returned HTTP 200 over HTTPS. This confirms that the public URL responded successfully when checked. If a browser still shows a problem, check the exact affected URL and whether the issue depends on the network, browser, or a signed-in session.
 
 ## Scope
 
